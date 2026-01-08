@@ -1,19 +1,26 @@
-# Gestion des Réunions - Odoo Module
+# ERP - Gestion des Réunions
 
-Ce projet est un module Odoo personnalisé pour la gestion des réunions.
+Ce dépôt contient le code source d'un module Odoo dédié à la "Gestion des Réunions".
 
-## Description
-Le module `gestion_reunions` permet de planifier, organiser et suivre les réunions au sein de l'entreprise.
+## Description du Projet
+Ce module a été développé pour faciliter l'organisation et le suivi des réunions au sein d'une entreprise. Il permet de :
+- Planifier des réunions.
+- Gérer les participants et les invitations.
+- Suivre les comptes rendus et les actions à entreprendre.
 
-## Contenu du Repository
-- **`/addons`** : Contient le code source du module `gestion_reunions`.
-- **`report.pdf`** : Rapport détaillé du projet.
-- **`README.md`** : Ce fichier.
+## Contenu du Dépôt
+- **`addons/`** : Le code source du module Odoo `gestion_reunions`.
+- **`report.pdf`** : Le rapport détaillé du projet.
+- **`docker-compose.yml`** : Fichier de configuration pour le déploiement Docker (si applicable).
+- **`README.md`** : Ce fichier de documentation.
 
-## Installation
-1. Cloner ce dépôt.
-2. Ajouter le chemin `addons` à votre configuration `odoo.conf`.
-3. Installer le module `gestion_reunions` depuis l'interface d'applications Odoo.
+## Installation et Utilisation
+1. Clonez ce dépôt :
+   ```bash
+   git clone https://github.com/akramekato/erp.git
+   ```
+2. Ajoutez le dossier `addons` à votre chemin de modules Odoo.
+3. Installez le module "Gestion des Réunions" depuis l'interface d'administration d'Odoo.
 
 ## Auteur
-[Votre Nom / Hinnovis]
+Projet réalisé dans le cadre académique/professionnel.
