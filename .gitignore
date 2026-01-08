@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.aux
+*.out
+*.toc
+*.lox
+*.fls
+*.fdb_latexmk

@@ -1,0 +1,68 @@
+<odoo>
+    <data>
+        <!-- Form View -->
+        <record id="view_reunion_form" model="ir.ui.view">
+            <field name="name">gestion.reunion.form</field>
+            <field name="model">gestion.reunion</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <field name="etat" widget="statusbar" options="{'clickable': '1'}"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="name"/>
+                                <field name="organisateur"/>
+                                <field name="date_reunion"/>
+                            </group>
+                            <group>
+                                <field name="salle"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Participants">
+                                <field name="participants"/>
+                            </page>
+                            <page string="Compte Rendu">
+                                <field name="compte_rendu"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Tree View -->
+        <record id="view_reunion_tree" model="ir.ui.view">
+            <field name="name">gestion.reunion.tree</field>
+            <field name="model">gestion.reunion</field>
+            <field name="arch" type="xml">
+                <tree sample="1">
+                    <field name="name"/>
+                    <field name="date_reunion"/>
+                    <field name="organisateur"/>
+                    <field name="salle"/>
+                    <field name="etat" widget="badge" decoration-info="etat == 'planifiee'" decoration-success="etat == 'terminee'" decoration-muted="etat == 'annulee'"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- Action -->
+        <record id="action_gestion_reunion" model="ir.actions.act_window">
+            <field name="name">Planification et suivi</field>
+            <field name="res_model">gestion.reunion</field>
+            <field name="view_mode">tree,form</field>
+            <field name="view_id" ref="view_reunion_tree"/>
+            <field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Créez votre première réunion !
+              </p>
+            </field>
+        </record>
+
+        <!-- Menus -->
+        <menuitem id="menu_gestion_reunions_root" name="Gestion des réunions" sequence="10"/>
+        <menuitem id="menu_gestion_reunions_sub" name="Planification et suivi" parent="menu_gestion_reunions_root" action="action_gestion_reunion"/>
+    </data>
+</odoo>
